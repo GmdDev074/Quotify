@@ -2,10 +2,11 @@ package com.zatswahm.quotify.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
-
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val Iris = Color(0xFF5B5FCE)
+val Lavender = Color(0xFF9FA8DA)
+val Coral = Color(0xFFFF8A80)
+val Midnight = Color(0xFF101427)
+val Sky = Color(0xFFE3F2FD)
+val Mint = Color(0xFF9DE2C6)
+val Slate = Color(0xFF2A3142)
+val Sand = Color(0xFFF6ECE4)
